@@ -4,19 +4,21 @@ A private study atlas for Nathan Phelps. One phone, no account. The mind map con
 
 Statuses in the starting map are a **first guess** (trading tools mostly Known or Learning, options in motion, math and physics fundamentals mostly Next, mill topics Learning). Change any of them.
 
-## Add to your home screen
+## App
 
-The installed app opens full screen, with an icon and a splash screen, and keeps working offline.
+[https://gls-wd91.github.io/Learning-Hub/](https://gls-wd91.github.io/Learning-Hub/)
+
+Add it to the home screen so it opens full screen, with an icon and a splash screen, and keeps working offline.
 
 ### iPhone
 
-1. Open the site in **Safari** (the install option is not available in Chrome on iOS).
+1. Open [https://gls-wd91.github.io/Learning-Hub/](https://gls-wd91.github.io/Learning-Hub/) in **Safari** (the install option is not available in Chrome on iOS).
 2. Tap the **Share** button.
 3. Tap **Add to Home Screen**, then **Add**.
 
 ### Android
 
-1. Open the site in **Chrome**.
+1. Open [https://gls-wd91.github.io/Learning-Hub/](https://gls-wd91.github.io/Learning-Hub/) in **Chrome**.
 2. Tap the menu, or the install banner when Chrome offers it.
 3. Tap **Install app**.
 
